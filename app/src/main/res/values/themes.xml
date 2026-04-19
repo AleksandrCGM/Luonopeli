@@ -1,0 +1,18 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Theme.Luentopeli" parent="Theme.AppCompat.DayNight.NoActionBar">
+        <!-- Primary brand color. -->
+        <item name="colorPrimary">@color/purple_500</item>
+        <item name="colorAccent">@color/teal_200</item>
+        <item name="android:statusBarColor">@color/purple_700</item>
+    </style>
+
+    <!-- Splash-teema -->
+    <style name="Theme.LuontopeliSplash" parent="Theme.SplashScreen">
+        <item name="windowSplashScreenBackground">#2E7D32</item>
+        <item name="windowSplashScreenAnimatedIcon">@drawable/ic_launcher_foreground</item>
+        <item name="postSplashScreenTheme">@style/Theme.Luentopeli</item>
+    </style>
+
+    <style name="Theme.Luontopeli" parent="Theme.Luentopeli" />
+</resources>
